@@ -1,41 +1,41 @@
 {
   "data": [
     {
-      "id": 1,
+      "id": "213f6e59-5153-5c00-9433-4b5e8cf6b699",
+      "slug": "hauts",
       "name": "Hauts",
-      "slug": "top",
       "group_type": "top",
       "is_optional": false,
       "sort_order": 1
     },
     {
-      "id": 2,
+      "id": "e5da4983-8379-5ab0-a5b8-3d3dd3994128",
+      "slug": "bas",
       "name": "Bas",
-      "slug": "bottom",
       "group_type": "bottom",
       "is_optional": false,
       "sort_order": 2
     },
     {
-      "id": 3,
+      "id": "5b40f239-9069-56d3-a43c-da78f0f0d17b",
+      "slug": "pieces-completes",
       "name": "Pièces complètes",
-      "slug": "one-piece",
       "group_type": "one_piece",
       "is_optional": false,
       "sort_order": 3
     },
     {
-      "id": 4,
+      "id": "a1cd9adf-1c4d-51b1-89e5-88eace2bc8f8",
+      "slug": "chaussures",
       "name": "Chaussures",
-      "slug": "shoes",
-      "group_type": "shoes",
+      "group_type": "footwear",
       "is_optional": false,
       "sort_order": 4
     },
     {
-      "id": 5,
+      "id": "672ee724-ea63-53ba-9f6f-739269c3edd4",
+      "slug": "accessoires",
       "name": "Accessoires",
-      "slug": "accessories",
       "group_type": "accessory",
       "is_optional": true,
       "sort_order": 5
